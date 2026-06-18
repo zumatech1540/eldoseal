@@ -1,0 +1,500 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<!-- ================= HERO SECTION ================= -->
+<section class="text-white text-center d-flex align-items-center position-relative"
+    style="
+        min-height: 70vh;
+        background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+        url('{% static "images/service2.jpg" %}') center/cover no-repeat;
+    ">
+
+    <div class="container">
+
+        <h1 class="display-3 fw-bold">
+            Our Impact
+        </h1>
+
+        <p class="lead mt-3 mx-auto" style="max-width:850px;">
+            Measuring how Eldoseal Rubber Solutions is transforming waste into value,
+            creating jobs, and driving Kenya’s circular economy.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= IMPACT NUMBERS ================= -->
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <h2 class="fw-bold text-center mb-5">Key Impact Metrics</h2>
+
+        <div class="row text-center g-4">
+
+            <div class="col-md-3">
+                <div class="p-4 shadow rounded h-100 bg-white">
+                    <h2 class="fw-bold text-success counter" data-target="8">0</h2>
+                    <p class="mb-0">Million Ksh Revenue (2024)</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="p-4 shadow rounded h-100 bg-white">
+                    <h2 class="fw-bold text-success counter" data-target="400">0</h2>
+                    <p class="mb-0">SMEs & Clients Served</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="p-4 shadow rounded h-100 bg-white">
+                    <h2 class="fw-bold text-success counter" data-target="10">0</h2>
+                    <p class="mb-0">Direct Jobs Created</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="p-4 shadow rounded h-100 bg-white">
+                    <h2 class="fw-bold text-success counter" data-target="70">0</h2>
+                    <p class="mb-0">% Waste Recycled</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= ENVIRONMENTAL IMPACT ================= -->
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="fw-bold">Environmental Impact</h2>
+
+            <p class="text-muted">
+                Reducing pollution through circular manufacturing
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="card border-0 shadow h-100 p-4 text-center">
+                    <h1>♻</h1>
+                    <h5 class="fw-bold mt-3">Waste Diversion</h5>
+                    <p>
+                        We recover rubber and plastic waste that would otherwise end up in landfills
+                        or open burning sites.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card border-0 shadow h-100 p-4 text-center">
+                    <h1>🌍</h1>
+                    <h5 class="fw-bold mt-3">Carbon Reduction</h5>
+                    <p>
+                        By recycling locally, we reduce emissions linked to imported rubber products
+                        and long supply chains.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card border-0 shadow h-100 p-4 text-center">
+                    <h1>🏭</h1>
+                    <h5 class="fw-bold mt-3">Circular Production</h5>
+                    <p>
+                        We close the loop by turning waste into new industrial products used across Kenya.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SOCIAL IMPACT ================= -->
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <!-- TITLE -->
+        <div class="text-center mb-5">
+
+            <h2 class="fw-bold display-5">
+                Social Impact
+            </h2>
+
+            <p class="text-muted mx-auto" style="max-width:800px;">
+                Empowering communities by turning waste into opportunity, creating green jobs,
+                building skills, and supporting local enterprises across Kenya.
+            </p>
+
+        </div>
+
+        <div class="row g-4">
+
+            <!-- JOB CREATION -->
+            <div class="col-md-4">
+                <div class="impact-card p-4 h-100 text-center">
+                    <div class="icon mb-3">👷‍♂️</div>
+                    <h5 class="fw-bold">Job Creation</h5>
+                    <p class="text-muted">
+                        We provide sustainable employment opportunities in waste collection,
+                        processing, and industrial manufacturing for youth and local communities.
+                    </p>
+                </div>
+            </div>
+
+            <!-- SKILLS DEVELOPMENT -->
+            <div class="col-md-4">
+                <div class="impact-card p-4 h-100 text-center">
+                    <div class="icon mb-3">🏫</div>
+                    <h5 class="fw-bold">Skills Development</h5>
+                    <p class="text-muted">
+                        We train workers in recycling technologies, rubber processing,
+                        and modern circular manufacturing systems.
+                    </p>
+                </div>
+            </div>
+
+            <!-- SME SUPPORT -->
+            <div class="col-md-4">
+                <div class="impact-card p-4 h-100 text-center">
+                    <div class="icon mb-3">🤝</div>
+                    <h5 class="fw-bold">SME Support</h5>
+                    <p class="text-muted">
+                        We supply affordable, durable rubber components that help small
+                        businesses reduce costs and grow sustainably.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= STYLE ================= -->
+<style>
+
+.impact-card{
+    background: #fff;
+    border-radius: 15px;
+    border: 1px solid #eee;
+    transition: all 0.35s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    cursor: pointer;
+}
+
+.impact-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    border-color: #14a44d;
+}
+
+.impact-card .icon{
+    font-size: 34px;
+    transition: 0.3s ease;
+}
+
+.impact-card:hover .icon{
+    transform: scale(1.2);
+}
+
+</style>
+
+
+<!-- ================= ECONOMIC IMPACT ================= -->
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="fw-bold">Economic Impact</h2>
+
+            <p class="text-muted">
+                Strengthening Kenya’s manufacturing and SME ecosystem
+            </p>
+
+        </div>
+
+        <div class="row text-center g-4">
+
+            <div class="col-md-4">
+                <div class="p-4 shadow rounded h-100">
+                    <h5>💰 Local Production</h5>
+                    <p>We reduce reliance on expensive imported rubber products.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="p-4 shadow rounded h-100">
+                    <h5>📈 Revenue Growth</h5>
+                    <p>Generated over Ksh 8M+ in revenue through sustainable production.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="p-4 shadow rounded h-100">
+                    <h5>🏬 SME Supply Chain</h5>
+                    <p>Supplying affordable components to hardware shops and workshops.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SDG ALIGNMENT ================= -->
+<section class="py-5 sdg-section text-white text-center">
+
+    <div class="container">
+
+        <!-- TITLE -->
+        <h2 class="fw-bold display-5 mb-3">
+            Aligned With Global SDGs
+        </h2>
+
+        <p class="lead mx-auto mb-5" style="max-width:900px;">
+            Our circular manufacturing model directly contributes to the United Nations Sustainable Development Goals,
+            driving environmental protection, industrial innovation, and inclusive economic growth.
+        </p>
+
+        <div class="row g-4 justify-content-center">
+
+            <!-- SDG 8 -->
+            <div class="col-md-2 col-6">
+                <div class="sdg-card p-3 h-100">
+                    <div class="sdg-icon">8</div>
+                    <p class="mb-0 small">Decent Work & Economic Growth</p>
+                </div>
+            </div>
+
+            <!-- SDG 9 -->
+            <div class="col-md-2 col-6">
+                <div class="sdg-card p-3 h-100">
+                    <div class="sdg-icon">9</div>
+                    <p class="mb-0 small">Industry, Innovation & Infrastructure</p>
+                </div>
+            </div>
+
+            <!-- SDG 11 -->
+            <div class="col-md-2 col-6">
+                <div class="sdg-card p-3 h-100">
+                    <div class="sdg-icon">11</div>
+                    <p class="mb-0 small">Sustainable Cities & Communities</p>
+                </div>
+            </div>
+
+            <!-- SDG 12 -->
+            <div class="col-md-2 col-6">
+                <div class="sdg-card p-3 h-100">
+                    <div class="sdg-icon">12</div>
+                    <p class="mb-0 small">Responsible Consumption & Production</p>
+                </div>
+            </div>
+
+            <!-- SDG 13 -->
+            <div class="col-md-2 col-6">
+                <div class="sdg-card p-3 h-100">
+                    <div class="sdg-icon">13</div>
+                    <p class="mb-0 small">Climate Action</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= STYLE ================= -->
+<style>
+
+.sdg-section{
+    background: linear-gradient(135deg, #c2f7da, #1dec6f);
+    position: relative;
+    overflow: hidden;
+}
+
+/* SDG CARDS */
+.sdg-card{
+    background: rgba(17, 88, 36, 0.12);
+    border: 1px solid rgba(43, 216, 173, 0.25);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    transition: all 0.35s ease;
+    cursor: pointer;
+}
+
+.sdg-card:hover{
+    transform: translateY(-10px) scale(1.05);
+    background: rgba(200, 246, 212, 0.18);
+    box-shadow: 0 20px 40px rgba(230, 222, 222, 0.616);
+}
+
+/* SDG NUMBER BADGE */
+.sdg-icon{
+    width: 55px;
+    height: 55px;
+    margin: 0 auto 10px;
+    border-radius: 50%;
+    background: rgb(126, 122, 235);
+    color: #12d466;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+</style>
+
+<!-- ================= FUTURE IMPACT ================= -->
+<section class="py-5 bg-light">
+
+    <div class="container text-center">
+
+        <!-- TITLE -->
+        <h2 class="fw-bold display-5 mb-3">
+            Future Impact Goals (2026–2028)
+        </h2>
+
+        <p class="text-muted mx-auto mb-5" style="max-width:850px;">
+            Our roadmap focuses on scaling circular manufacturing capacity, creating green employment,
+            and expanding sustainable supply networks across Kenya and beyond.
+        </p>
+
+        <div class="row g-4">
+
+            <!-- GOAL 1 -->
+            <div class="col-md-4">
+                <div class="future-card p-4 h-100">
+                    <h2 class="fw-bold text-success">500T+</h2>
+                    <h5 class="fw-bold mt-2">Waste Processed</h5>
+                    <p class="text-muted">
+                        Annual recycling capacity target for rubber and plastic waste through advanced processing systems.
+                    </p>
+                </div>
+            </div>
+
+            <!-- GOAL 2 -->
+            <div class="col-md-4">
+                <div class="future-card p-4 h-100">
+                    <h2 class="fw-bold text-success">100+</h2>
+                    <h5 class="fw-bold mt-2">Green Jobs Created</h5>
+                    <p class="text-muted">
+                        Expanding employment opportunities for youth in sustainable manufacturing and recycling sectors.
+                    </p>
+                </div>
+            </div>
+
+            <!-- GOAL 3 -->
+            <div class="col-md-4">
+                <div class="future-card p-4 h-100">
+                    <h2 class="fw-bold text-success">Nationwide</h2>
+                    <h5 class="fw-bold mt-2">Supply Expansion</h5>
+                    <p class="text-muted">
+                        Building a strong distribution network to serve industries across all regions of Kenya.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= STYLE ================= -->
+<style>
+
+.future-card{
+    background: #fff;
+    border-radius: 15px;
+    border: 1px solid #eee;
+    transition: all 0.35s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    cursor: pointer;
+}
+
+.future-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    border-color: #14a44d;
+}
+
+</style>
+
+
+<!-- ================= CTA ================= -->
+<section class="py-5 text-center text-white"
+    style="background: linear-gradient(135deg, #1b5e20, #2e7d32);">
+
+    <div class="container">
+
+        <h2 class="fw-bold">Be Part of the Impact</h2>
+
+        <p class="lead mt-3">
+            Partner with Eldoseal Rubber Solutions to scale sustainable manufacturing in Kenya.
+        </p>
+
+        <a href="{% url 'contact' %}" class="btn btn-warning btn-lg px-5 mt-3">
+            Partner With Us
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= COUNTER SCRIPT ================= -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const counters = document.querySelectorAll('.counter');
+
+    counters.forEach(counter => {
+        counter.innerText = "0";
+
+        function update() {
+            const target = +counter.getAttribute('data-target');
+            const current = +counter.innerText;
+
+            const step = Math.ceil(target / 100);
+
+            if (current < target) {
+                counter.innerText = current + step;
+                setTimeout(update, 20);
+            } else {
+                counter.innerText = target;
+            }
+        }
+
+        update();
+    });
+
+});
+</script>
+
+{% endblock %}

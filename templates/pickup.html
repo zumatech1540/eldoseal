@@ -1,0 +1,160 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<!-- ================= HERO ================= -->
+<section class="py-5 text-white text-center"
+         style="background:#2e7d32;">
+
+    <div class="container">
+        <h1 class="fw-bold display-5">Request Waste Pickup</h1>
+        <p class="lead mt-3">
+            Schedule a waste collection with NAIBERI MRF. We collect plastic, organic, metal, and mixed waste.
+        </p>
+    </div>
+
+</section>
+<!-- ================= ROUTINE PICKUP SCHEDULE ================= -->
+<section class="py-4">
+
+    <div class="container">
+
+        <div class="text-center mb-4">
+            <h2 class="fw-bold">Routine Collection Schedule</h2>
+            <p class="text-muted">
+                NAIBERI MRF operates a planned waste collection system across different zones.
+            </p>
+        </div>
+
+        <div class="row g-4 text-center">
+
+            <!-- MONDAY -->
+            <div class="col-md-3">
+                <div class="card border-0 shadow-sm p-3 h-100">
+                    <h5 class="fw-bold text-success">Monday</h5>
+                    <p class="mb-1">Plastic Waste Collection</p>
+                    <small class="text-muted">Naiberi & nearby villages</small>
+                </div>
+            </div>
+
+            <!-- TUESDAY -->
+            <div class="col-md-3">
+                <div class="card border-0 shadow-sm p-3 h-100">
+                    <h5 class="fw-bold text-success">Tuesday</h5>
+                    <p class="mb-1">Organic Waste Pickup</p>
+                    <small class="text-muted">Homes & markets</small>
+                </div>
+            </div>
+
+            <!-- WEDNESDAY -->
+            <div class="col-md-3">
+                <div class="card border-0 shadow-sm p-3 h-100">
+                    <h5 class="fw-bold text-success">Wednesday</h5>
+                    <p class="mb-1">Metal & Scrap Collection</p>
+                    <small class="text-muted">Industrial & households</small>
+                </div>
+            </div>
+
+            <!-- THURSDAY -->
+            <div class="col-md-3">
+                <div class="card border-0 shadow-sm p-3 h-100">
+                    <h5 class="fw-bold text-success">Thursday</h5>
+                    <p class="mb-1">Mixed Waste Collection</p>
+                    <small class="text-muted">All zones</small>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= FORM SECTION ================= -->
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-7">
+
+                <!-- ================= SUCCESS MESSAGE ================= -->
+                {% if messages %}
+                    {% for message in messages %}
+                        <div class="alert alert-success alert-dismissible fade show" role="alert">
+                            {{ message }}
+                            <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                        </div>
+                    {% endfor %}
+                {% endif %}
+
+                <div class="card border-0 shadow p-4 rounded-4">
+
+                    <h3 class="text-center fw-bold mb-4">Pickup Request Form</h3>
+
+                    <form method="POST">
+                        {% csrf_token %}
+
+                        <!-- NAME -->
+                        <div class="mb-3">
+                            <label class="form-label">Full Name</label>
+                            <input type="text" name="name" class="form-control" placeholder="Enter your full name" required>
+                        </div>
+
+                        <!-- PHONE -->
+                        <div class="mb-3">
+                            <label class="form-label">Phone Number</label>
+                            <input type="tel" name="phone" class="form-control" placeholder="+254..." required>
+                        </div>
+
+                        <!-- LOCATION -->
+                        <div class="mb-3">
+                            <label class="form-label">Location</label>
+                            <input type="text" name="location" class="form-control" placeholder="Your pickup location" required>
+                        </div>
+
+                        <!-- WASTE TYPE -->
+                        <div class="mb-3">
+                            <label class="form-label">Type of Waste</label>
+                            <select name="waste_type" class="form-select" required>
+                                <option value="">-- Select Waste Type --</option>
+                                <option>Plastic</option>
+                                <option>Organic</option>
+                                <option>Metal</option>
+                                <option>Glass</option>
+                                <option>Mixed Waste</option>
+                            </select>
+                        </div>
+
+                        <!-- MESSAGE -->
+                        <div class="mb-3">
+                            <label class="form-label">Additional Message</label>
+                            <textarea name="message" class="form-control" rows="4"
+                                      placeholder="Any special instructions (optional)"></textarea>
+                        </div>
+
+                        <!-- BUTTON -->
+                        <button type="submit" class="btn btn-success w-100 btn-lg">
+                            🚛 Submit Pickup Request
+                        </button>
+
+                    </form>
+
+                </div>
+
+                <!-- OPTIONAL INFO -->
+                <div class="text-center mt-4 text-muted">
+                    We usually respond within 24 hours.
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

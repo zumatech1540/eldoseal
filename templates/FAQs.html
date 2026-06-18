@@ -1,0 +1,456 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<!-- ================= HERO ================= -->
+<section class="text-white text-center d-flex align-items-center position-relative"
+    style="
+        min-height: 70vh;
+        background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+        url('{% static "images/fa1.jpg" %}') center/cover no-repeat;
+    ">
+
+    <div class="container">
+
+        <h1 class="display-3 fw-bold">
+            Have Questions?
+        </h1>
+
+        <h2 class="fw-bold text-warning">We Have Answers!</h2>
+
+        <p class="lead mx-auto mt-3" style="max-width:900px;">
+            Everything you need to know about Eldoseal Rubber Solutions,
+            our eco-friendly products, recycling services, and partnerships.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SUPPORT HUB ================= -->
+<section class="py-5" style="background: linear-gradient(to bottom, #f8f9fa, #ffffff);">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+            <span class="badge bg-success px-3 py-2 mb-3">
+                SUPPORT CENTER
+            </span>
+
+            <h2 class="fw-bold display-5">
+                Need Help? We're Here For You
+            </h2>
+
+            <p class="text-muted mx-auto" style="max-width:750px;">
+                Connect with Eldoseal Rubber Solutions through your preferred channel.
+                Our team is ready to answer product, partnership, and investment inquiries.
+            </p>
+        </div>
+
+        <div class="row g-4">
+
+            <!-- CALL -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="support-card h-100 text-center p-4">
+
+                    <div class="support-icon bg-success">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+
+                    <h4 class="fw-bold mt-4">
+                        Call Support
+                    </h4>
+
+                    <p class="text-muted">
+                        Speak directly with our team during business hours for immediate assistance.
+                    </p>
+
+                    <h5 class="fw-bold text-success mb-4">
+                        +254 742 278766
+                    </h5>
+
+                    <a href="tel:+254742278766"
+                       class="btn btn-success btn-lg rounded-pill px-4">
+                        Call Now
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- WHATSAPP -->
+            <div class="col-lg-4 col-md-6">
+
+                <div class="support-card h-100 text-center p-4">
+
+                    <div class="support-icon bg-warning">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+
+                    <h4 class="fw-bold mt-4">
+                        WhatsApp Chat
+                    </h4>
+
+                    <p class="text-muted">
+                        Get instant responses, product information, and support through WhatsApp.
+                    </p>
+
+                    <h5 class="fw-bold text-success mb-4">
+                        Online Support
+                    </h5>
+
+                    <a href="https://wa.me/254742278766"
+                       target="_blank"
+                       class="btn btn-warning btn-lg rounded-pill px-4">
+                        Start Chat
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- EMAIL -->
+            <div class="col-lg-4 col-md-6 mx-auto">
+
+                <div class="support-card h-100 text-center p-4">
+
+                    <div class="support-icon bg-primary">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+
+                    <h4 class="fw-bold mt-4">
+                        Email Support
+                    </h4>
+
+                    <p class="text-muted">
+                        Send us detailed inquiries and receive a response within 24 hours.
+                    </p>
+
+                    <h6 class="fw-bold text-success mb-4">
+                        eldoseal.ke@gmail.com
+                    </h6>
+
+                    <a href="mailto:eldoseal.ke@gmail.com"
+                       class="btn btn-primary btn-lg rounded-pill px-4">
+                        Send Email
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FAQ EXPLORER ================= -->
+<section class="py-5 bg-light">
+
+    <div class="container text-center">
+
+        <h2 class="fw-bold">FAQ Explorer</h2>
+
+        <p class="text-muted">
+            Browse questions about our services, products, and partnerships
+        </p>
+
+        <div class="row mt-4 g-4 justify-content-center">
+
+            <!-- ================= RECYCLING ================= -->
+            <div class="col-md-4">
+
+                <div class="card border-0 shadow h-100 faq-explorer-card">
+
+                    <img src="{% static 'images/fa4.jpg' %}"
+                         class="card-img-top"
+                         style="height:220px; object-fit:cover;">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="fw-bold">♻ Recycling</h5>
+                        <p class="text-muted">
+                            Learn how we convert waste into value through circular manufacturing.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= PRODUCTS ================= -->
+            <div class="col-md-4">
+
+                <div class="card border-0 shadow h-100 faq-explorer-card">
+
+                    <img src="{% static 'images/fa1.jpg' %}"
+                         class="card-img-top"
+                         style="height:220px; object-fit:cover;">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="fw-bold">🏭 Products</h5>
+                        <p class="text-muted">
+                            Explore our rubber manufacturing solutions and industrial components.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ================= SERVICES ================= -->
+            <div class="col-md-4">
+
+                <div class="card border-0 shadow h-100 faq-explorer-card">
+
+                    <img src="{% static 'images/fa3.jpg' %}"
+                         class="card-img-top"
+                         style="height:220px; object-fit:cover;">
+
+                    <div class="card-body text-center">
+
+                        <h5 class="fw-bold">🤝 Services</h5>
+                        <p class="text-muted">
+                            Understand our industrial support, recycling, and collection systems.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SEARCH BAR ================= -->
+<section class="py-3 bg-light">
+
+    <div class="container text-center">
+
+        <input type="text" id="faqSearch" class="form-control w-50 mx-auto"
+               placeholder="Search FAQs...">
+
+    </div>
+
+</section>
+
+
+<!-- ================= FAQ TABS (UPGRADED UI) ================= -->
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <!-- ================= TABS ================= -->
+        <ul class="nav nav-pills justify-content-center mb-5">
+
+            <li class="nav-item">
+                <button class="nav-link active" onclick="showTab('all')">All</button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link active" onclick="showTab('general')">General</button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link active" onclick="showTab('services')">Services</button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link active" onclick="showTab('products')">Products</button>
+            </li>
+
+            <li class="nav-item">
+                <button class="nav-link active" onclick="showTab('partners')">Partnerships</button>
+            </li>
+
+        </ul>
+
+
+        <!-- ================= FAQ GRID ================= -->
+        <div class="row justify-content-center">
+
+            <!-- ===== GENERAL ===== -->
+            <div class="col-md-8 faq-item general mb-3">
+                <div class="faq-card p-4 shadow-sm rounded bg-white text-center">
+                    <h5>What materials do you accept?</h5>
+                    <p>We accept rubber, plastic, and industrial waste materials from SMEs and communities.</p>
+                </div>
+            </div>
+
+            <div class="col-md-8 faq-item general mb-3">
+                <div class="faq-card p-4 shadow-sm rounded bg-white text-center">
+                    <h5>Do you offer doorstep collection?</h5>
+                    <p>Yes, we provide scheduled and bulk waste collection services across selected regions.</p>
+                </div>
+            </div>
+
+            <div class="col-md-8 faq-item general mb-3">
+                <div class="faq-card p-4 shadow-sm rounded bg-white text-center">
+                    <h5>How do I become a supplier or buyer?</h5>
+                    <p>You can contact us via phone, WhatsApp, or email to register as a partner or client.</p>
+                </div>
+            </div>
+
+
+            <!-- ===== SERVICES ===== -->
+            <div class="col-md-8 faq-item services mb-3">
+                <div class="faq-card p-4 shadow-sm rounded bg-white text-center">
+                    <h5>What waste collection services do you offer?</h5>
+                    <p>We handle industrial, commercial, and community waste collection and recycling.</p>
+                </div>
+            </div>
+
+            <div class="col-md-8 faq-item services mb-3">
+                <div class="faq-card p-4 shadow-sm rounded bg-white text-center">
+                    <h5>How does your manufacturing process work?</h5>
+                    <p>We collect, sort, clean, crush, mold, and finish rubber products for industrial use.</p>
+                </div>
+            </div>
+
+            <div class="col-md-8 faq-item services mb-3">
+                <div class="faq-card p-4 shadow-sm rounded bg-white text-center">
+                    <h5>Do you provide custom production services?</h5>
+                    <p>Yes, we offer custom rubber molding based on client specifications and industrial needs.</p>
+                </div>
+            </div>
+
+
+            <!-- ===== PRODUCTS ===== -->
+            <div class="col-md-8 faq-item products mb-3">
+                <div class="faq-card p-4 shadow-sm rounded bg-white text-center">
+                    <h5>What products do you manufacture?</h5>
+                    <p>We produce ferrules, seals, bushes, handles, pedals, and roofing washers.</p>
+                </div>
+            </div>
+
+            <div class="col-md-8 faq-item products mb-3">
+                <div class="faq-card p-4 shadow-sm rounded bg-white text-center">
+                    <h5>Are your products durable?</h5>
+                    <p>Yes, our products are engineered for industrial strength and long-term use.</p>
+                </div>
+            </div>
+
+            <div class="col-md-8 faq-item products mb-3">
+                <div class="faq-card p-4 shadow-sm rounded bg-white text-center">
+                    <h5>Do you offer custom manufacturing?</h5>
+                    <p>Yes, we design and produce custom rubber components for SMEs and industries.</p>
+                </div>
+            </div>
+
+
+            <!-- ===== PARTNERSHIPS ===== -->
+            <div class="col-md-8 faq-item partners mb-3">
+                <div class="faq-card p-4 shadow-sm rounded bg-white text-center">
+                    <h5>How can I partner with Eldoseal?</h5>
+                    <p>Contact us through our official channels for partnership, investment, or collaboration.</p>
+                </div>
+            </div>
+
+            <div class="col-md-8 faq-item partners mb-3">
+                <div class="faq-card p-4 shadow-sm rounded bg-white text-center">
+                    <h5>Do you offer training or internships?</h5>
+                    <p>Yes, we provide training programs for youth in recycling and manufacturing skills.</p>
+                </div>
+            </div>
+
+            <div class="col-md-8 faq-item partners mb-3">
+                <div class="faq-card p-4 shadow-sm rounded bg-white text-center">
+                    <h5>Can NGOs or institutions collaborate with you?</h5>
+                    <p>Yes, we actively partner with NGOs, schools, and government programs.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= NEWSLETTER ================= -->
+<section class="py-5 bg-success text-white text-center">
+
+    <div class="container">
+
+        <h2 class="fw-bold">Stay Updated on Sustainability</h2>
+
+        <p class="lead mt-3">
+            Get updates on recycling, products, and circular economy innovations.
+        </p>
+
+        <div class="row justify-content-center mt-4">
+
+            <div class="col-md-6">
+
+                <input type="email" class="form-control mb-3" placeholder="Enter your email">
+
+                <button class="btn btn-warning w-100">
+                    Subscribe
+                </button>
+
+                <small class="d-block mt-2">
+                    We respect your privacy. Unsubscribe anytime.
+                </small>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SCRIPT ================= -->
+<script>
+
+// TAB FILTER
+function showTab(category) {
+
+    let items = document.querySelectorAll('.faq-item');
+
+    items.forEach(item => {
+
+        if (category === 'all') {
+            item.style.display = 'block';
+        } else {
+            item.style.display = item.classList.contains(category) ? 'block' : 'none';
+        }
+
+    });
+}
+
+// SEARCH FILTER
+document.getElementById('faqSearch').addEventListener('keyup', function () {
+
+    let value = this.value.toLowerCase();
+
+    let items = document.querySelectorAll('.faq-item');
+
+    items.forEach(item => {
+
+        let text = item.innerText.toLowerCase();
+
+        item.style.display = text.includes(value) ? 'block' : 'none';
+
+    });
+
+});
+
+</script>
+
+{% endblock %}

@@ -1,0 +1,507 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<!-- ================= HERO SECTION ================= -->
+<section class="text-white text-center d-flex align-items-center position-relative"
+    style="
+        min-height: 70vh;
+        background: linear-gradient(rgba(183, 244, 183, 0.75), rgba(0,0,0,0.75)),
+        url('{% static "images/rubber_factory.jpg" %}') center/cover no-repeat;
+    ">
+
+    <div class="container">
+
+        <h1 class="display-3 fw-bold">
+            Recycled Rubber Technology 
+        </h1>
+
+        <p class="lead mt-3 mx-auto" style="max-width:850px;">
+            We are a Kenyan circular manufacturing company transforming waste rubber and plastic
+            into durable industrial products that power SMEs and reduce environmental pollution.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= WHO WE ARE ================= -->
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center g-5">
+
+            <div class="col-lg-6">
+
+                <img src="{% static 'images/wheel.jpg' %}"
+                     class="img-fluid rounded-4 shadow"
+                     style="height:420px; object-fit:cover; width:100%;">
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <h2 class="fw-bold">Who We Are</h2>
+
+                <p class="text-muted mt-3">
+                    Eldoseal Rubber Solutions Limited is a Kenyan-based manufacturing company
+                    focused on recycling post-consumer rubber and plastic waste into high-quality,
+                    affordable industrial components.
+                </p>
+
+                <p class="text-muted">
+                    We serve SMEs, artisans, hardware stores, and manufacturers who struggle
+                    with expensive imported rubber products.
+                </p>
+
+                <p class="text-muted">
+                    Our goal is to build a strong circular economy that reduces waste,
+                    creates jobs, and strengthens local production capacity.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROBLEM ================= -->
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <h2 class="fw-bold text-center mb-4">The Problem We Solve</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-6">
+                <div class="card border-0 shadow p-4 h-100">
+                    <h5>High Cost of Imports</h5>
+                    <p>Local industries depend on expensive imported rubber components.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card border-0 shadow p-4 h-100">
+                    <h5>Waste Pollution</h5>
+                    <p>Rubber and plastic waste continues to grow with limited recycling systems.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card border-0 shadow p-4 h-100">
+                    <h5>SME Production Gap</h5>
+                    <p>Small manufacturers cannot access custom or small-batch rubber parts.</p>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card border-0 shadow p-4 h-100">
+                    <h5>Unemployment</h5>
+                    <p>Limited green manufacturing jobs for youth and communities.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= WHAT WE DO ================= -->
+<section class="py-5 bg-white">
+
+    <div class="container text-center">
+
+        <!-- TITLE -->
+        <h2 class="fw-bold display-5 mb-3">
+            What We Do
+        </h2>
+
+        <!-- SUBTITLE -->
+        <p class="lead mx-auto text-muted" style="max-width:900px;">
+            We collect post-consumer rubber and plastic waste, process it through advanced recycling systems,
+            and transform it into durable, cost-effective, and eco-friendly industrial components proudly made in Kenya.
+        </p>
+
+        <!-- VALUE FLOW -->
+        <div class="row justify-content-center mt-4 mb-4">
+
+            <div class="col-lg-10">
+                <div class="p-3 border rounded bg-light shadow-sm">
+                    <strong>Collection → Recycling → Manufacturing → Industrial Supply</strong>
+                    <span class="text-muted d-block mt-1">
+                        Building a cleaner, circular manufacturing economy in Kenya
+                    </span>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- PRODUCTS / OUTPUTS -->
+        <div class="row g-3 mt-3">
+
+            <div class="col-md-3 col-6">
+                <div class="p-3 border rounded shadow-sm h-100 bg-light">
+                    ✔ Ferrules
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+                <div class="p-3 border rounded shadow-sm h-100 bg-light">
+                    ✔ Bushes & Seals
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+                <div class="p-3 border rounded shadow-sm h-100 bg-light">
+                    ✔ Handles & Pedals
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+                <div class="p-3 border rounded shadow-sm h-100 bg-light">
+                    ✔ Roofing Washers
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PROCESS ================= -->
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <h2 class="fw-bold text-center mb-4">How It Works</h2>
+
+        <div class="row text-center g-4">
+
+            <div class="col-md-3">
+                <div class="p-3 shadow rounded h-100">
+                    <h5>1. Collection</h5>
+                    <p>We source waste rubber and plastic from communities.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="p-3 shadow rounded h-100">
+                    <h5>2. Sorting</h5>
+                    <p>Materials are cleaned and sorted for quality control.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="p-3 shadow rounded h-100">
+                    <h5>3. Manufacturing</h5>
+                    <p>We crush and mold materials into useful products.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="p-3 shadow rounded h-100">
+                    <h5>4. Distribution</h5>
+                    <p>Products are supplied to SMEs and industries.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= IMPACT ================= -->
+<section class="py-5 bg-light">
+
+    <div class="container text-center">
+
+        <!-- TITLE -->
+        <h2 class="fw-bold display-5 mb-3">
+            Our Impact
+        </h2>
+
+        <!-- SUBTITLE -->
+        <p class="lead text-muted mx-auto mb-5" style="max-width:850px;">
+            Driving measurable environmental and economic transformation through circular manufacturing,
+            job creation, and sustainable industrial production in Kenya.
+        </p>
+
+        <!-- STATS -->
+        <div class="row g-4">
+
+            <div class="col-md-3 col-6">
+                <div class="p-4 bg-white shadow-sm border rounded h-100">
+                    <h2 class="fw-bold text-success">KSh 8M+</h2>
+                    <p class="mb-0 text-muted">Revenue Generated (2024)</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+                <div class="p-4 bg-white shadow-sm border rounded h-100">
+                    <h2 class="fw-bold text-success">10+</h2>
+                    <p class="mb-0 text-muted">Youth Employed</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+                <div class="p-4 bg-white shadow-sm border rounded h-100">
+                    <h2 class="fw-bold text-success">400+</h2>
+                    <p class="mb-0 text-muted">Customers Served</p>
+                </div>
+            </div>
+
+            <div class="col-md-3 col-6">
+                <div class="p-4 bg-white shadow-sm border rounded h-100">
+                    <h2 class="fw-bold text-success">70%</h2>
+                    <p class="mb-0 text-muted">Waste Recycled</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= VISION & MISSION ================= -->
+<section class="vision-section text-white text-center">
+
+    <!-- BUBBLES BACKGROUND -->
+    <div class="bubbles">
+        <span></span><span></span><span></span><span></span><span></span>
+        <span></span><span></span><span></span>
+    </div>
+
+    <div class="container position-relative">
+
+        <!-- TITLE -->
+        <h2 class="fw-bold display-5 mb-3">
+            Vision & Mission
+        </h2>
+
+        <p class="lead mx-auto mb-5" style="max-width:900px;">
+            Driving Kenya’s circular economy by transforming waste into valuable industrial solutions
+            that empower communities and protect the environment.
+        </p>
+
+        <div class="row g-4 justify-content-center">
+
+            <!-- VISION -->
+            <div class="col-md-6">
+                <div class="glass-card p-4 h-100">
+                    <h4 class="fw-bold mb-3">🌍 Our Vision</h4>
+                    <p>
+                        To become Kenya’s leading circular manufacturing company,
+                        transforming waste into value while empowering communities
+                        and reducing environmental pollution.
+                    </p>
+                </div>
+            </div>
+
+            <!-- MISSION -->
+            <div class="col-md-6">
+                <div class="glass-card p-4 h-100">
+                    <h4 class="fw-bold mb-3">🎯 Our Mission</h4>
+                    <p>
+                        To collect and recycle rubber and plastic waste into durable industrial products,
+                        create green jobs for youth, and support sustainable manufacturing in Kenya.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= STYLE ================= -->
+<style>
+
+.vision-section{
+    position: relative;
+    padding: 100px 0;
+    background: linear-gradient(135deg, #7ff0b2, #0b5c2b);
+    overflow: hidden;
+}
+
+/* GLASS CARDS */
+.glass-card{
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+    transition: 0.4s ease;
+    cursor: pointer;
+}
+
+.glass-card:hover{
+    transform: translateY(-10px) scale(1.02);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+    background: rgba(255,255,255,0.18);
+}
+
+/* BUBBLES */
+.bubbles span{
+    position: absolute;
+    bottom: -150px;
+    width: 20px;
+    height: 20px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 50%;
+    animation: rise 15s infinite linear;
+}
+
+.bubbles span:nth-child(1){ left: 5%;  width: 25px; height: 25px; animation-duration: 12s; }
+.bubbles span:nth-child(2){ left: 15%; animation-duration: 18s; }
+.bubbles span:nth-child(3){ left: 25%; width: 30px; height: 30px; animation-duration: 20s; }
+.bubbles span:nth-child(4){ left: 35%; animation-duration: 16s; }
+.bubbles span:nth-child(5){ left: 50%; width: 22px; height: 22px; animation-duration: 14s; }
+.bubbles span:nth-child(6){ left: 65%; animation-duration: 19s; }
+.bubbles span:nth-child(7){ left: 80%; width: 28px; height: 28px; animation-duration: 17s; }
+.bubbles span:nth-child(8){ left: 90%; animation-duration: 21s; }
+
+@keyframes rise{
+    0%{
+        transform: translateY(0);
+        opacity: 0;
+    }
+    50%{
+        opacity: 1;
+    }
+    100%{
+        transform: translateY(-900px);
+        opacity: 0;
+    }
+}
+
+</style>
+
+
+<!-- ================= TEAM ================= -->
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <!-- TITLE -->
+        <h2 class="fw-bold text-center display-5 mb-3">
+            Our Leadership Team
+        </h2>
+
+        <p class="text-center text-muted mb-5 mx-auto" style="max-width:800px;">
+            A dedicated team driving innovation, sustainability, and excellence in circular manufacturing
+            and waste transformation.
+        </p>
+
+        <div class="row g-4 text-center">
+
+            <!-- MEMBER 1 -->
+            <div class="col-md-3 col-6">
+                <div class="team-card p-4 h-100">
+                    <div class="avatar mb-3">EC</div>
+                    <h5 class="fw-bold mb-1">Eusilah Cheptoo</h5>
+                    <p class="text-success fw-semibold mb-0">Managing Director</p>
+                </div>
+            </div>
+
+            <!-- MEMBER 2 -->
+            <div class="col-md-3 col-6">
+                <div class="team-card p-4 h-100">
+                    <div class="avatar mb-3">CE</div>
+                    <h5 class="fw-bold mb-1">Camilus Echesa</h5>
+                    <p class="text-success fw-semibold mb-0">Production Manager</p>
+                </div>
+            </div>
+
+            <!-- MEMBER 3 -->
+            <div class="col-md-3 col-6">
+                <div class="team-card p-4 h-100">
+                    <div class="avatar mb-3">CC</div>
+                    <h5 class="fw-bold mb-1">Consolata Cheruto</h5>
+                    <p class="text-success fw-semibold mb-0">Sales & Marketing</p>
+                </div>
+            </div>
+
+            <!-- MEMBER 4 -->
+            <div class="col-md-3 col-6">
+                <div class="team-card p-4 h-100">
+                    <div class="avatar mb-3">MY</div>
+                    <h5 class="fw-bold mb-1">Miriam Yator</h5>
+                    <p class="text-success fw-semibold mb-0">Finance & Administration</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= STYLE ================= -->
+<style>
+
+.team-card{
+    background: #fff;
+    border-radius: 15px;
+    border: 1px solid #eee;
+    transition: all 0.35s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.team-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+/* INITIALS AVATAR */
+.avatar{
+    width: 70px;
+    height: 70px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #0a7a3d, #14a44d);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+</style>
+
+
+<!-- ================= CTA ================= -->
+<section class="py-5 text-center">
+
+    <div class="container">
+
+        <h2 class="fw-bold">Let’s Build Kenya’s Circular Economy Together</h2>
+
+        <p class="text-muted mb-4">
+            Partner with Eldoseal Rubber Solutions to scale sustainable manufacturing.
+        </p>
+
+        <a href="{% url 'contact' %}" class="btn btn-success btn-lg px-5">
+            Contact Us
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}

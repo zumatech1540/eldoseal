@@ -1,0 +1,432 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<!-- ================= HERO SECTION ================= -->
+<section class="text-white text-center d-flex align-items-center position-relative"
+    style="
+        min-height: 70vh;
+        background: linear-gradient(rgba(129, 153, 250, 0.75), rgba(0,0,0,0.75)),
+        url('{% static "images/service2.jpg" %}') center/cover no-repeat;
+    ">
+
+    <div class="container">
+
+        <h1 class="display-3 fw-bold">
+            Our Services
+        </h1>
+
+        <p class="lead mt-3 mx-auto" style="max-width:850px;">
+            We provide sustainable rubber recycling, manufacturing, and supply solutions
+            that support SMEs, industries, and local artisans across Kenya.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CORE SERVICES ================= -->
+<section class="py-5">
+
+    <div class="container">
+
+        <h2 class="fw-bold text-center mb-5">What We Offer</h2>
+
+        <div class="row g-4">
+
+            <!-- SERVICE 1 -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow h-100 p-4 text-center">
+
+                    <img src="{% static 'images/waste1.jpg' %}"
+                         class="img-fluid rounded mb-3"
+                         style="height:200px; object-fit:cover;">
+
+                    <h5 class="fw-bold">♻ Rubber Waste Recycling</h5>
+                    <p class="text-muted">
+                        We collect and process post-consumer rubber waste into usable raw materials
+                        for industrial manufacturing.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- SERVICE 2 -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow h-100 p-4 text-center">
+
+                    <img src="{% static 'images/mold.jpg' %}"
+                         class="img-fluid rounded mb-3"
+                         style="height:200px; object-fit:cover;">
+
+                    <h5 class="fw-bold">🏭 Rubber Molding & Manufacturing</h5>
+                    <p class="text-muted">
+                        We manufacture durable rubber components such as seals, bushes,
+                        ferrules, handles, and washers.
+                    </p>
+
+                </div>
+            </div>
+
+            <!-- SERVICE 3 -->
+            <div class="col-md-4">
+                <div class="card border-0 shadow h-100 p-4 text-center">
+
+                    <img src="{% static 'images/rupper.jpg' %}"
+                         class="img-fluid rounded mb-3"
+                         style="height:200px; object-fit:cover;">
+
+                    <h5 class="fw-bold">🛠 Custom Rubber Solutions</h5>
+                    <p class="text-muted">
+                        We design and produce small-batch or custom rubber parts
+                        for SMEs and specialized industries.
+                    </p>
+
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PRODUCT RANGE ================= -->
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <!-- TITLE -->
+        <h2 class="fw-bold display-5 text-center mb-3">
+            Product Range
+        </h2>
+
+        <p class="text-center text-muted mb-5 mx-auto" style="max-width:800px;">
+            High-quality, affordable rubber products manufactured from recycled materials,
+            powering Kenya’s circular industrial economy.
+        </p>
+
+        <div class="row g-4 text-center">
+
+            <!-- PRODUCT 1 -->
+            <div class="col-md-3 col-6">
+                <div class="product-card p-4 h-100">
+                    <h5 class="fw-bold">Ferrules</h5>
+                    <p class="text-success fw-bold">Ksh 3 – 50</p>
+                    <p class="text-muted small">
+                        Protective industrial fittings for mechanical applications.
+                    </p>
+                </div>
+            </div>
+
+            <!-- PRODUCT 2 -->
+            <div class="col-md-3 col-6">
+                <div class="product-card p-4 h-100">
+                    <h5 class="fw-bold">Bushes & Seals</h5>
+                    <p class="text-success fw-bold">Ksh 5 – 70</p>
+                    <p class="text-muted small">
+                        Essential components for automotive and machinery systems.
+                    </p>
+                </div>
+            </div>
+
+            <!-- PRODUCT 3 -->
+            <div class="col-md-3 col-6">
+                <div class="product-card p-4 h-100">
+                    <h5 class="fw-bold">Handles & Pedals</h5>
+                    <p class="text-success fw-bold">Ksh 50 – 100</p>
+                    <p class="text-muted small">
+                        Durable rubber parts for tools, equipment, and industrial use.
+                    </p>
+                </div>
+            </div>
+
+            <!-- PRODUCT 4 -->
+            <div class="col-md-3 col-6">
+                <div class="product-card p-4 h-100">
+                    <h5 class="fw-bold">Roofing Washers</h5>
+                    <p class="text-success fw-bold">Ksh 1 – 3</p>
+                    <p class="text-muted small">
+                        Waterproof sealing solutions for construction applications.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= STYLE ================= -->
+<style>
+
+.product-card{
+    background: #fff;
+    border-radius: 15px;
+    border: 1px solid #eee;
+    transition: all 0.35s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    cursor: pointer;
+}
+
+.product-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    border-color: #14a44d;
+}
+
+/* optional subtle glow on hover */
+.product-card:hover h5{
+    color: #14a44d;
+}
+
+</style>
+
+
+<!-- ================= PROCESS ================= -->
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <!-- TITLE -->
+        <h2 class="fw-bold display-5 text-center mb-3">
+            Our Process
+        </h2>
+
+        <p class="text-center text-muted mb-5 mx-auto" style="max-width:800px;">
+            A streamlined circular manufacturing system that transforms waste into value through
+            efficient, sustainable, and quality-driven production stages.
+        </p>
+
+        <div class="row g-4 text-center">
+
+            <!-- STEP 1 -->
+            <div class="col-md-3 col-6">
+                <div class="process-card p-4 h-100">
+                    <div class="step-circle mb-3">1</div>
+                    <h5 class="fw-bold">Collection</h5>
+                    <p class="text-muted small">
+                        We collect post-consumer rubber and plastic waste from communities and industries.
+                    </p>
+                </div>
+            </div>
+
+            <!-- STEP 2 -->
+            <div class="col-md-3 col-6">
+                <div class="process-card p-4 h-100">
+                    <div class="step-circle mb-3">2</div>
+                    <h5 class="fw-bold">Sorting</h5>
+                    <p class="text-muted small">
+                        Materials are cleaned, separated, and prepared for high-quality processing.
+                    </p>
+                </div>
+            </div>
+
+            <!-- STEP 3 -->
+            <div class="col-md-3 col-6">
+                <div class="process-card p-4 h-100">
+                    <div class="step-circle mb-3">3</div>
+                    <h5 class="fw-bold">Processing</h5>
+                    <p class="text-muted small">
+                        We crush, refine, heat, and mold materials into durable industrial components.
+                    </p>
+                </div>
+            </div>
+
+            <!-- STEP 4 -->
+            <div class="col-md-3 col-6">
+                <div class="process-card p-4 h-100">
+                    <div class="step-circle mb-3">4</div>
+                    <h5 class="fw-bold">Distribution</h5>
+                    <p class="text-muted small">
+                        Finished products are supplied to SMEs, hardware stores, and industries across Kenya.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= STYLE ================= -->
+<style>
+
+.process-card{
+    background: #fff;
+    border-radius: 15px;
+    border: 1px solid #eee;
+    transition: all 0.35s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    cursor: pointer;
+}
+
+.process-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    border-color: #14a44d;
+}
+
+/* STEP NUMBER CIRCLE */
+.step-circle{
+    width: 45px;
+    height: 45px;
+    margin: 0 auto;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #0a7a3d, #14a44d);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+</style>
+
+<!-- ================= INDUSTRIES WE SERVE ================= -->
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <!-- TITLE -->
+        <h2 class="fw-bold display-5 text-center mb-3">
+            Industries We Serve
+        </h2>
+
+        <p class="text-center text-muted mb-5 mx-auto" style="max-width:800px;">
+            Our recycled rubber products support key sectors across Kenya by providing
+            durable, affordable, and sustainable industrial solutions.
+        </p>
+
+        <div class="row g-4 text-center">
+
+            <!-- CONSTRUCTION -->
+            <div class="col-md-3 col-6">
+                <div class="industry-card p-4 h-100">
+                    <div class="icon mb-3">🏗</div>
+                    <h5 class="fw-bold">Construction</h5>
+                </div>
+            </div>
+
+            <!-- MANUFACTURING -->
+            <div class="col-md-3 col-6">
+                <div class="industry-card p-4 h-100">
+                    <div class="icon mb-3">⚙</div>
+                    <h5 class="fw-bold">Manufacturing</h5>
+                </div>
+            </div>
+
+            <!-- AGRICULTURE -->
+            <div class="col-md-3 col-6">
+                <div class="industry-card p-4 h-100">
+                    <div class="icon mb-3">🚜</div>
+                    <h5 class="fw-bold">Agriculture</h5>
+                </div>
+            </div>
+
+            <!-- FOOTWEAR -->
+            <div class="col-md-3 col-6">
+                <div class="industry-card p-4 h-100">
+                    <div class="icon mb-3">👟</div>
+                    <h5 class="fw-bold">Footwear</h5>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= STYLE ================= -->
+<style>
+
+.industry-card{
+    background: #fff;
+    border-radius: 15px;
+    border: 1px solid #eee;
+    transition: all 0.35s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    cursor: pointer;
+}
+
+.industry-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+    border-color: #14a44d;
+}
+
+.industry-card .icon{
+    font-size: 32px;
+}
+
+.industry-card:hover .icon{
+    transform: scale(1.2);
+    transition: 0.3s ease;
+}
+
+</style>
+
+<!-- ================= VALUE PROPOSITION ================= -->
+<section class="py-5">
+
+    <div class="container text-center">
+
+        <h2 class="fw-bold mb-4">Why Choose Eldoseal?</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-4">
+                <div class="p-4 shadow rounded h-100">
+                    <h5>💰 Cost Effective</h5>
+                    <p>Locally made products reduce import dependency and cost.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="p-4 shadow rounded h-100">
+                    <h5>♻ Sustainable</h5>
+                    <p>We reduce environmental waste through circular manufacturing.</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="p-4 shadow rounded h-100">
+                    <h5>🇰🇪 Made in Kenya</h5>
+                    <p>Supporting local industry and creating green jobs.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+<section class="py-5 text-white text-center"
+    style="background: linear-gradient(135deg, #b7efbb, #2e7d32);">
+
+    <div class="container">
+
+        <h2 class="fw-bold">Need Custom Rubber Solutions?</h2>
+
+        <p class="lead mt-3">
+            We design and manufacture tailored rubber components for your business needs.
+        </p>
+
+        <a href="{% url 'contact' %}" class="btn btn-warning btn-lg px-5 mt-3">
+            Request a Quote
+        </a>
+
+    </div>
+
+</section>
+
+{% endblock %}

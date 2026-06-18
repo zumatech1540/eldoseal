@@ -1,0 +1,369 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<!-- ================= HERO ================= -->
+<section class="text-white text-center d-flex align-items-center"
+    style="
+        min-height: 60vh;
+        background: linear-gradient(rgba(180, 244, 178, 0.75), rgba(0,0,0,.75)),
+        url('{% static "images/contact-banner.jpg" %}') center/cover no-repeat;
+    ">
+
+    <div class="container">
+
+        <h1 class="display-3 fw-bold">
+            Contact Eldoseal
+        </h1>
+
+        <p class="lead mt-3 mx-auto" style="max-width:850px;">
+            We'd love to hear from you. Whether you're a customer,
+            supplier, partner, or investor, our team is ready to assist.
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ================= CONTACT INFO ================= -->
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="row g-4">
+
+            <!-- Phone -->
+            <div class="col-lg-3 col-md-6">
+
+                <div class="contact-card text-center p-4 h-100">
+
+                    <div class="icon-circle bg-success">
+                        <i class="fas fa-phone-alt"></i>
+                    </div>
+
+                    <h5 class="fw-bold mt-4">
+                        Call Us
+                    </h5>
+
+                    <p class="text-muted">
+                        Speak directly with our support team.
+                    </p>
+
+                    <h6 class="fw-bold text-success">
+                        +254 742 278766
+                    </h6>
+
+                </div>
+
+            </div>
+
+            <!-- WhatsApp -->
+            <div class="col-lg-3 col-md-6">
+
+                <div class="contact-card text-center p-4 h-100">
+
+                    <div class="icon-circle bg-warning">
+                        <i class="fab fa-whatsapp"></i>
+                    </div>
+
+                    <h5 class="fw-bold mt-4">
+                        WhatsApp
+                    </h5>
+
+                    <p class="text-muted">
+                        Chat with us instantly.
+                    </p>
+
+                    <a href="https://wa.me/254742278766"
+                       target="_blank"
+                       class="btn btn-warning rounded-pill">
+                        Start Chat
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Email -->
+            <div class="col-lg-3 col-md-6">
+
+                <div class="contact-card text-center p-4 h-100">
+
+                    <div class="icon-circle bg-primary">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+
+                    <h5 class="fw-bold mt-4">
+                        Email
+                    </h5>
+
+                    <p class="text-muted">
+                        Send us your inquiry.
+                    </p>
+
+                    <h6 class="fw-bold">
+                        eldoseal.ke@gmail.com
+                    </h6>
+
+                </div>
+
+            </div>
+
+            <!-- Location -->
+            <div class="col-lg-3 col-md-6">
+
+                <div class="contact-card text-center p-4 h-100">
+
+                    <div class="icon-circle bg-danger">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+
+                    <h5 class="fw-bold mt-4">
+                        Location
+                    </h5>
+
+                    <p class="text-muted">
+                        Eldoret, Kenya
+                    </p>
+
+                    <h6 class="fw-bold">
+                        Uasin Gishu County
+                    </h6>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT FORM ================= -->
+<section class="py-5">
+
+    <div class="container">
+
+        <div class="row g-5">
+
+            <!-- Form -->
+            <div class="col-lg-7">
+
+                <div class="shadow rounded-4 p-5 bg-white">
+
+                    <h2 class="fw-bold mb-4">
+                        Send Us A Message
+                    </h2>
+
+                    <form method="POST">
+
+                        {% csrf_token %}
+
+                        <div class="row">
+
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">
+                                    Full Name
+                                </label>
+
+                                <input type="text"
+                                       class="form-control"
+                                       placeholder="Enter your name">
+                            </div>
+
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">
+                                    Email Address
+                                </label>
+
+                                <input type="email"
+                                       class="form-control"
+                                       placeholder="Enter your email">
+                            </div>
+
+                        </div>
+
+                        <div class="mb-3">
+
+                            <label class="form-label">
+                                Subject
+                            </label>
+
+                            <input type="text"
+                                   class="form-control"
+                                   placeholder="Subject">
+
+                        </div>
+
+                        <div class="mb-4">
+
+                            <label class="form-label">
+                                Message
+                            </label>
+
+                            <textarea class="form-control"
+                                      rows="6"
+                                      placeholder="Write your message"></textarea>
+
+                        </div>
+
+                        <button class="btn btn-success btn-lg px-5">
+                            Send Message
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+            <!-- Business Info -->
+            <div class="col-lg-5">
+
+                <div class="shadow rounded-4 p-5 bg-light h-100">
+
+                    <h3 class="fw-bold">
+                        Business Hours
+                    </h3>
+
+                    <hr>
+
+                    <p>
+                        <strong>Monday - Friday</strong><br>
+                        8:00 AM – 5:00 PM
+                    </p>
+
+                    <p>
+                        <strong>Saturday</strong><br>
+                        8:00 AM – 1:00 PM
+                    </p>
+
+                    <p>
+                        <strong>Sunday</strong><br>
+                        Closed
+                    </p>
+
+                    <hr>
+
+                    <h4 class="fw-bold">
+                        Why Contact Us?
+                    </h4>
+
+                    <ul>
+                        <li>Product inquiries</li>
+                        <li>Custom manufacturing requests</li>
+                        <li>Investment opportunities</li>
+                        <li>Partnership discussions</li>
+                        <li>Waste supply arrangements</li>
+                        <li>Bulk orders</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MAP SECTION ================= -->
+<section class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="text-center mb-4">
+
+            <h2 class="fw-bold">
+                Find Us
+            </h2>
+
+            <p class="text-muted">
+                Visit our operations and manufacturing facility.
+            </p>
+
+        </div>
+
+        <div class="shadow rounded overflow-hidden">
+
+            <iframe
+                src="https://maps.google.com/maps?q=Eldoret&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                width="100%"
+                height="450"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CTA ================= -->
+<section class="py-5 text-center text-white"
+    style="background: linear-gradient(135deg,#1b5e20,#2e7d32);">
+
+    <div class="container">
+
+        <h2 class="fw-bold">
+            Let's Build A Sustainable Future Together
+        </h2>
+
+        <p class="lead mt-3">
+            Partner with Eldoseal Rubber Solutions and support
+            innovation, sustainability, and local manufacturing.
+        </p>
+
+        <a href="https://wa.me/254742278766"
+           target="_blank"
+           class="btn btn-warning btn-lg mt-3 px-5">
+
+            Chat On WhatsApp
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<style>
+
+.contact-card{
+    background:white;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.contact-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+.icon-circle{
+    width:80px;
+    height:80px;
+    border-radius:50%;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.icon-circle i{
+    color:white;
+    font-size:30px;
+}
+
+</style>
+
+{% endblock %}
